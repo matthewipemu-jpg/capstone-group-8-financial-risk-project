@@ -1,1 +1,2 @@
 Capstone project for Group 8, Project 2- financial stress, Predicting mobile money customer liquidity stress using machine learning and financial behavior analysis.
+financial stress is the difficulty experience by an individual when meeting their financial responsibilities or needs. It may be as a result of low income, unemployment, debt, poor financial management etc. Financial stress analysis can save individual from psychological effect and allow a better financial decision making.
